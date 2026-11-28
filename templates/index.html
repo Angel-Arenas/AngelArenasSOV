@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel de ventas desde Google Sheets</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172033; background: #f3f6fb; }
+    body { margin: 0; }
+    main { max-width: 1100px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { margin-bottom: .35rem; }
+    .muted { color: #586579; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+    .card, section { background: white; border: 1px solid #dfe5ef; border-radius: 10px; padding: 1rem; }
+    .card strong { display: block; font-size: 1.4rem; margin-top: .35rem; }
+    section { margin: 1rem 0; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: .65rem; border-bottom: 1px solid #e8edf4; white-space: nowrap; }
+    th { background: #f7f9fc; }
+    .error { background: #fff1f0; border: 1px solid #e7a9a4; border-radius: 8px; padding: 1rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Panel de ventas</h1>
+  <p class="muted">Datos consultados desde Google Sheets al cargar esta página. Recarga para sincronizar.</p>
+
+  {% if error %}
+    <div class="error" role="alert"><strong>No se pudieron cargar los datos:</strong> {{ error }}</div>
+  {% else %}
+    <div class="cards">
+      <div class="card">Registros procesados<strong>{{ total }}</strong></div>
+      {% if total %}
+      <div class="card">Importe total<strong>{{ "%.2f"|format(stats.importe_total) }}</strong></div>
+      <div class="card">Importe promedio<strong>{{ "%.2f"|format(stats.importe_promedio) }}</strong></div>
+      <div class="card">Importe máximo / mínimo<strong>{{ "%.2f"|format(stats.importe_maximo) }} / {{ "%.2f"|format(stats.importe_minimo) }}</strong></div>
+      {% endif %}
+    </div>
+
+    <section>
+      <h2>Importe por categoría</h2>
+      {% if categories %}
+      <table>
+        <thead><tr><th>Categoría</th><th>Importe</th></tr></thead>
+        <tbody>
+        {% for item in categories %}
+          <tr><td>{{ item.Categoria }}</td><td>{{ "%.2f"|format(item.Importe) }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      {% else %}<p class="muted">Aún no hay registros.</p>{% endif %}
+    </section>
+
+    <section>
+      <h2>Registros</h2>
+      {% if records %}
+      <table>
+        <thead>
+          <tr><th>Fecha</th><th>Categoría</th><th>Producto</th><th>Cantidad</th><th>Precio unitario</th><th>Importe</th></tr>
+        </thead>
+        <tbody>
+        {% for row in records %}
+          <tr>
+            <td>{{ row.Fecha }}</td><td>{{ row.Categoria }}</td><td>{{ row.Producto }}</td>
+            <td>{{ row.Cantidad }}</td><td>{{ "%.2f"|format(row.Precio_Unitario) }}</td>
+            <td>{{ "%.2f"|format(row.Importe) }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      {% else %}<p class="muted">No hay registros para mostrar.</p>{% endif %}
+    </section>
+  {% endif %}
+</main>
+</body>
+</html>
