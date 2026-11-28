@@ -1,0 +1,61 @@
+Fecha,Categoria,Producto,Cantidad,Precio_Unitario
+2026-01-03,Bebidas,Cafe,8,3.50
+2026-01-04,Snacks,Galletas,12,1.25
+2026-01-05,Lacteos,Leche,10,1.80
+2026-01-06,Frutas,Manzanas,15,0.60
+2026-01-07,Limpieza,Detergente,4,6.90
+2026-01-08,Despensa,Arroz,9,2.40
+2026-01-09,Bebidas,Te,7,2.75
+2026-01-10,Snacks,Papas fritas,11,1.50
+2026-01-11,Lacteos,Queso,5,4.80
+2026-01-12,Frutas,Bananas,18,0.35
+2026-01-13,Limpieza,Jabon,8,1.20
+2026-01-14,Despensa,Pasta,13,1.10
+2026-01-15,Bebidas,Jugo de naranja,6,2.20
+2026-01-16,Snacks,Chocolate,9,1.75
+2026-01-17,Lacteos,Yogur,14,0.95
+2026-01-18,Frutas,Naranjas,20,0.45
+2026-01-19,Limpieza,Limpiador multiuso,5,3.60
+2026-01-20,Despensa,Aceite,7,4.25
+2026-01-21,Bebidas,Agua mineral,16,0.90
+2026-01-22,Snacks,Frutos secos,6,3.20
+2026-01-23,Lacteos,Mantequilla,4,2.85
+2026-01-24,Frutas,Peras,12,0.70
+2026-01-25,Limpieza,Esponjas,10,0.80
+2026-01-26,Despensa,Frijoles,8,1.95
+2026-01-27,Bebidas,Cafe,10,3.50
+2026-01-28,Snacks,Galletas,15,1.25
+2026-01-29,Lacteos,Leche,12,1.80
+2026-01-30,Frutas,Manzanas,22,0.60
+2026-02-01,Limpieza,Detergente,6,6.90
+2026-02-02,Despensa,Arroz,11,2.40
+2026-02-03,Bebidas,Te,9,2.75
+2026-02-04,Snacks,Papas fritas,14,1.50
+2026-02-05,Lacteos,Queso,7,4.80
+2026-02-06,Frutas,Bananas,24,0.35
+2026-02-07,Limpieza,Jabon,11,1.20
+2026-02-08,Despensa,Pasta,16,1.10
+2026-02-09,Bebidas,Jugo de naranja,8,2.20
+2026-02-10,Snacks,Chocolate,12,1.75
+2026-02-11,Lacteos,Yogur,18,0.95
+2026-02-12,Frutas,Naranjas,25,0.45
+2026-02-13,Limpieza,Limpiador multiuso,7,3.60
+2026-02-14,Despensa,Aceite,9,4.25
+2026-02-15,Bebidas,Agua mineral,20,0.90
+2026-02-16,Snacks,Frutos secos,8,3.20
+2026-02-17,Lacteos,Mantequilla,6,2.85
+2026-02-18,Frutas,Peras,16,0.70
+2026-02-19,Limpieza,Esponjas,14,0.80
+2026-02-20,Despensa,Frijoles,10,1.95
+2026-02-21,Bebidas,Cafe,13,3.50
+2026-02-22,Snacks,Galletas,18,1.25
+2026-02-23,Lacteos,Leche,15,1.80
+2026-02-24,Frutas,Manzanas,28,0.60
+2026-02-25,Limpieza,Detergente,8,6.90
+2026-02-26,Despensa,Arroz,14,2.40
+2026-02-27,Bebidas,Te,11,2.75
+2026-02-28,Snacks,Papas fritas,17,1.50
+2026-03-01,Lacteos,Queso,9,4.80
+2026-03-02,Frutas,Bananas,30,0.35
+2026-03-03,Limpieza,Jabon,15,1.20
+2026-03-04,Despensa,Pasta,19,1.10
